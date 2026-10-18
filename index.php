@@ -86,3 +86,6 @@ $urunler = $sorgu->fetchAll(PDO::FETCH_ASSOC);
 
 </body>
 </html>
+<?php
+// Test yorum satırı - Git push denemesi
+    ?>
