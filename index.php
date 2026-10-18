@@ -86,3 +86,7 @@ $urunler = $sorgu->fetchAll(PDO::FETCH_ASSOC);
 
 </body>
 </html>
+
+<?php
+//yorum satırı 
+?>
